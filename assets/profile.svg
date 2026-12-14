@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" width="480" height="560" role="img" aria-labelledby="profileTitle">
+  <title id="profileTitle">Illustrated profile placeholder of R. Hemalakshmi</title>
+  <defs>
+    <linearGradient id="bgGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f1e3"/>
+      <stop offset="0.55" stop-color="#eee5cf"/>
+      <stop offset="1" stop-color="#e2d6bc"/>
+    </linearGradient>
+    <linearGradient id="blazerGradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b5c57"/>
+      <stop offset="1" stop-color="#073f3c"/>
+    </linearGradient>
+    <linearGradient id="hairGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a1d17"/>
+      <stop offset="1" stop-color="#17100c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Cement-paper background -->
+  <rect width="480" height="560" rx="3" fill="url(#bgGradient)"/>
+  <circle cx="398" cy="92" r="122" fill="url(#glow)" opacity="0.6"/>
+
+  <!-- Chettinad tile corner: teal block with ochre inset -->
+  <g>
+    <rect x="392" y="24" width="64" height="64" fill="#0b5c57"/>
+    <rect x="408" y="40" width="32" height="32" fill="#e2a52c"/>
+    <rect x="420" y="52" width="8" height="8" fill="#f7f1e3"/>
+  </g>
+
+  <!-- Small tile lattice, top left -->
+  <g fill="#0b5c57" opacity="0.22">
+    <rect x="28" y="28" width="12" height="12"/>
+    <rect x="48" y="28" width="12" height="12"/>
+    <rect x="28" y="48" width="12" height="12"/>
+    <rect x="68" y="48" width="12" height="12"/>
+    <rect x="48" y="68" width="12" height="12"/>
+  </g>
+  <g fill="#b03a2c" opacity="0.28">
+    <rect x="48" y="48" width="12" height="12"/>
+    <rect x="68" y="28" width="12" height="12"/>
+  </g>
+
+  <!-- Brick and ochre tile accents, lower corners -->
+  <rect x="26" y="490" width="46" height="46" fill="#b03a2c" opacity="0.85"/>
+  <rect x="38" y="502" width="22" height="22" fill="#e2a52c"/>
+  <rect x="432" y="470" width="24" height="24" fill="#e2a52c" opacity="0.85"/>
+
+  <!-- Decorative marks -->
+  <g fill="#0b5c57" opacity="0.35">
+    <circle cx="356" cy="148" r="3"/>
+    <circle cx="375" cy="148" r="3"/>
+    <circle cx="394" cy="148" r="3"/>
+    <circle cx="356" cy="167" r="3"/>
+    <circle cx="375" cy="167" r="3"/>
+  </g>
+  <g fill="#b03a2c" opacity="0.62">
+    <path d="M388 196l3.4 9.6 9.6 3.4-9.6 3.4-3.4 9.6-3.4-9.6-9.6-3.4 9.6-3.4z"/>
+    <path d="M86 336l2.3 6.4 6.4 2.3-6.4 2.3-2.3 6.4-2.3-6.4-6.4-2.3 6.4-2.3z" opacity="0.7"/>
+  </g>
+
+  <!-- Portrait illustration -->
+  <g>
+    <path d="M143 272c0-78 43-132 97-132s97 54 97 132v108c0 24-18 42-42 42h-14V292H199v130h-14c-24 0-42-18-42-42z" fill="url(#hairGradient)"/>
+
+    <path d="M215 322h50v54c0 14-11 25-25 25s-25-11-25-25z" fill="#d9a98e"/>
+    <path d="M215 340c14 9 36 9 50 0v20c-14 11-36 11-50 0z" fill="#c98f73" opacity="0.55"/>
+
+    <path d="M58 560c5-98 71-160 182-160s177 62 182 160z" fill="url(#blazerGradient)"/>
+    <path d="M196 402l44 76 44-76c-12-7-27-11-44-11s-32 4-44 11z" fill="#f7f1e3"/>
+    <path d="M196 402l-34 17 44 91 34-32z" fill="#084a46"/>
+    <path d="M284 402l34 17-44 91-34-32z" fill="#084a46"/>
+    <path d="M188 410c14-8 33-12 52-12s38 4 52 12" fill="none" stroke="#e2a52c" stroke-width="2" opacity="0.55"/>
+
+    <circle cx="163" cy="266" r="16" fill="#eec6ab"/>
+    <circle cx="317" cy="266" r="16" fill="#eec6ab"/>
+
+    <path d="M164 246c0-54 34-92 76-92s76 38 76 92v31c0 52-34 91-76 91s-76-39-76-91z" fill="#eec6ab"/>
+
+    <path d="M157 256c-8-66 32-110 83-110 55 0 92 41 85 111-9-35-23-58-46-70-20 25-62 35-92 31-12 10-22 22-30 38z" fill="url(#hairGradient)"/>
+    <path d="M180 177c19-23 48-33 78-28-16 5-30 14-42 25-12 2-24 3-36 3z" fill="#0b5c57" opacity="0.25"/>
+
+    <path d="M196 241c9-7 20-7 28-2" fill="none" stroke="#2a1d17" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M256 239c9-5 20-4 28 3" fill="none" stroke="#2a1d17" stroke-width="3.5" stroke-linecap="round"/>
+
+    <ellipse cx="209" cy="257" rx="4.5" ry="5.5" fill="#1e1410"/>
+    <ellipse cx="271" cy="257" rx="4.5" ry="5.5" fill="#1e1410"/>
+    <circle cx="210.5" cy="255" r="1.4" fill="#ffffff"/>
+    <circle cx="272.5" cy="255" r="1.4" fill="#ffffff"/>
+
+    <path d="M240 262v18c0 3-2 5-5 6" fill="none" stroke="#cf9277" stroke-width="2.5" stroke-linecap="round"/>
+
+    <path d="M222 295c11 10 25 10 36 0" fill="none" stroke="#a8564b" stroke-width="3.2" stroke-linecap="round"/>
+
+    <ellipse cx="192" cy="281" rx="14" ry="7" fill="#ef9f9a" opacity="0.3"/>
+    <ellipse cx="288" cy="281" rx="14" ry="7" fill="#ef9f9a" opacity="0.3"/>
+
+    <rect x="156" y="283" width="9" height="9" fill="#e2a52c"/>
+    <rect x="315" y="283" width="9" height="9" fill="#e2a52c"/>
+
+    <path d="M160 256c-3 34 1 55 9 76 4-30 3-56-2-79z" fill="#17100c"/>
+    <path d="M320 256c3 34-1 55-9 76-4-30-3-56 2-79z" fill="#17100c"/>
+  </g>
+
+  <!-- Monogram badge -->
+  <g>
+    <rect x="344" y="484" width="92" height="48" fill="#fcfaf3" stroke="#191c1a" stroke-width="2"/>
+    <rect x="352" y="492" width="8" height="32" fill="#e2a52c"/>
+    <text x="398" y="516" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="1" fill="#0b5c57">HL</text>
+  </g>
+
+  <rect x="1" y="1" width="478" height="558" rx="3" fill="none" stroke="#191c1a" stroke-width="2"/>
+</svg>
